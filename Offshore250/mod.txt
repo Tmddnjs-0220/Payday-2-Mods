@@ -1,0 +1,16 @@
+{
+  "name": "Offshore 250M",
+  "description": "Add 250 million offshore per menu keypress.",
+  "author": "Local",
+  "version": "1.1",
+  "blt_version": 2,
+  "keybinds": [{
+    "keybind_id": "offshore250_raise_balance",
+    "name": "Offshore 250M",
+    "description": "Add $250,000,000 offshore per press.",
+    "script_path": "money.lua",
+    "run_in_menu": true,
+    "run_in_game": false,
+    "localized": false
+  }]
+}

@@ -1,0 +1,1 @@
+{"name":"Level 100","version":"1.0","author":"Local","description":"Level up from the main menu.","blt_version":2,"keybinds":[{"keybind_id":"local_level100_xp","name":"Level 100","description":"Gain remaining XP to level 100 outside lobbies.","script_path":"level.lua","run_in_menu":true,"run_in_game":false,"localized":false}]}
